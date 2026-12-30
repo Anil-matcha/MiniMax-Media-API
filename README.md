@@ -4,6 +4,7 @@ Compare MiniMax video, speech, and music generation workflows exposed through Mu
 
 ## Related Projects
 
+- [MiniMax Media API on Hugging Face](https://huggingface.co/Muapi/MiniMax-Media-API)
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — multi-model generative media workflows.
 - [AI Video API](https://github.com/Anil-matcha/AI-Video-API) — examples for video-generation APIs.
 - [OpenAI API examples](https://github.com/Anil-matcha/OpenAI-API) — other media and model endpoints available through Muapi.
